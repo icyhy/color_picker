@@ -1,0 +1,43 @@
+{
+  "appId": "com.colorpicker.app",
+  "productName": "Color Picker",
+  "copyright": "Copyright © 2025 huangyang",
+  "directories": {
+    "output": "dist-electron",
+    "app": "."
+  },
+  "files": [
+    "dist/js/main.js",
+    "src/preload.js",
+    "dist/**/*"
+  ],
+  "extraMetadata": {
+    "main": "dist/js/main.js"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64", "ia32"]
+      }
+    ]
+  },
+  "mac": {
+    "target": [
+      {
+        "target": "dmg",
+        "arch": ["x64", "arm64"]
+      }
+    ]
+  },
+  "linux": {
+    "target": [
+      "AppImage",
+      "deb"
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true
+  }
+}

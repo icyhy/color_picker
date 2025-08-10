@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>基本测试页面</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f0f0f0;
+    }
+    h1 {
+      color: #333;
+    }
+    .color-box {
+      width: 100px;
+      height: 100px;
+      background-color: #3b82f6;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>这是一个基本测试页面</h1>
+  <p>这个页面不使用React，仅包含基本的HTML和CSS。</p>
+  <div class="color-box"></div>
+
+  <script>
+    // 添加一些简单的JavaScript以测试功能
+    document.addEventListener('DOMContentLoaded', () => {
+      console.log('基本测试页面加载成功');
+      const colorBox = document.querySelector('.color-box');
+      colorBox.addEventListener('click', () => {
+        colorBox.style.backgroundColor = '#ef4444';
+      });
+    });
+  </script>
+</body>
+</html>
